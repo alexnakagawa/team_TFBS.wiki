@@ -1,0 +1,1 @@
+This week, we tried tackling the alignment of all of the sequences and coming up with a coherent way to visualize the parts of the sequence that align with the other sequences. You can find the code in `notebooks/week2.ipynb`.
