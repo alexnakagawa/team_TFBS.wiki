@@ -1,2 +1,2 @@
 ## Week 2 [March 7, 2018 - March 13, 2018]
-This week, we tried tackling the alignment of all of the sequences and coming up with a coherent way to visualize the parts of the sequence that align with the other sequences. You can find the code in `notebooks/week2.ipynb`.
+This week, we tried tackling the alignment of all of the sequences and coming up with a coherent way to visualize the parts of the sequence that align with the other sequences. You can find the code in `notebooks/week2.ipynb`. The data file that we worked with is from the Google Drive data folder, with the zip file `3.species_24_only_07March2018.zip`.
